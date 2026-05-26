@@ -1,0 +1,13 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: operaciones
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/operaciones_db
+    username: postgres
+    password: sql
+  jpa:
+    hibernate:
+      ddl-auto: update
