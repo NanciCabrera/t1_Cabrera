@@ -1,13 +1,15 @@
-package credito;
+package creditos;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.openfeign.EnableFeignClients;
 
+@EnableFeignClients
 @SpringBootApplication
-public class CreditoApplication {
+public class CreditosApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(CreditoApplication.class, args);
+		SpringApplication.run(CreditosApplication.class, args);
 	}
 
 }

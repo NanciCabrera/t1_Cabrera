@@ -1,10 +1,10 @@
-package credito;
+package creditos;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class CreditoApplicationTests {
+class CreditosApplicationTests {
 
 	@Test
 	void contextLoads() {
